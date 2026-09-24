@@ -30,24 +30,39 @@
 
 ![Python](https://img.shields.io/badge/Python-000000?style=flat-square&logo=python&logoColor=white)
 ![OWASP](https://img.shields.io/badge/OWASP_Top_10-000000?style=flat-square&logo=owasp&logoColor=white)
+![AI/LLM](https://img.shields.io/badge/AI%2FLLM-000000?style=flat-square&logo=openai&logoColor=white)
 ![Playwright](https://img.shields.io/badge/Playwright-000000?style=flat-square&logo=playwright&logoColor=white)
 ![CI/CD](https://img.shields.io/badge/CI%2FCD_ready-000000?style=flat-square&logo=githubactions&logoColor=white)
 [![Release](https://img.shields.io/github/v/release/DenReanin/gung12?style=flat-square&color=000000&labelColor=000000)](https://github.com/DenReanin/gung12/releases)
 
 Detects **12 OWASP vulnerability categories** (SQLi, XSS, SSTI, XXE, NoSQLi, CSRF…) in web forms. SPA support (Angular/React/Vue) via Playwright, AI-assisted triage (Gemini/Groq), WAF-bypass mode, HTML/JSON reports and CI/CD-friendly exit codes. Cross-platform binaries in [Releases](https://github.com/DenReanin/gung12/releases). *MSc thesis project.*
 
-### 🔑 [Encryption App](https://github.com/DenReanin/encryption-app) — hybrid RSA + AES file encryption
+### 🎣 [Kno-Tic](https://github.com/DenReanin/Kno-Tic) — AI-powered phishing detection
 
-![Java](https://img.shields.io/badge/Java-000000?style=flat-square&logo=openjdk&logoColor=white)
-![Swing](https://img.shields.io/badge/Java_Swing-000000?style=flat-square&logoColor=white)
+![React](https://img.shields.io/badge/React-000000?style=flat-square&logo=react&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-000000?style=flat-square&logo=tailwindcss&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-000000?style=flat-square&logo=fastapi&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-000000?style=flat-square&logo=sqlite&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini%2FLLaMA-000000?style=flat-square&logo=googlegemini&logoColor=white)
 
-Secure file encryption desktop app implementing hybrid RSA + AES encryption.
+Cybersecurity web application aimed at detecting and analyzing phishing and social engineering threats using Artificial Intelligence.
 
 ### 📐 [Code-Tracer](https://github.com/DenReanin/code-tracer) — interactive propositional logic learning
 
+![Angular](https://img.shields.io/badge/Angular-000000?style=flat-square&logo=angular&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-000000?style=flat-square&logo=typescript&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
 
-Educational web app for learning propositional logic. *BSc thesis project.*
+Interactive educational web application designed in a modern web environment to facilitate the learning of propositional logic. *BSc thesis project.*
+
+### ⚽ [FieldMaster](https://github.com/DenReanin/litesparkweb) — 3D sports tactical platform
+
+![Angular](https://img.shields.io/badge/Angular-000000?style=flat-square&logo=angular&logoColor=white)
+![Django](https://img.shields.io/badge/Django-000000?style=flat-square&logo=django&logoColor=white)
+![WebGL](https://img.shields.io/badge/WebGL-000000?style=flat-square&logo=webgl&logoColor=white)
+![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)
+
+PBL (Project-Based Learning) sports tactical platform that allows designing, simulating, and analyzing 3D plays using a custom graphics engine.
 
 ---
 
