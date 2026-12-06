@@ -31,9 +31,8 @@ I build practical tools for application security, web vulnerability testing, and
 | **[Code-Tracer](https://github.com/DenReanin/code-tracer)** | Interactive propositional logic and natural deduction platform (visual trees, truth tables, proofs) | Angular, TypeScript, Blockly, D3.js, KaTeX | BSc Thesis (9.5/10) · [Live Demo](https://code-tracer.vercel.app/) |
 | **[Kno-Tic](https://github.com/DenReanin/Kno-Tic)** | Explainable phishing and social-engineering analysis across text, URLs, and screenshots | React, TypeScript, FastAPI, SQLite | Banco Sabadell Mentoring |
 | **[Chess Master](https://github.com/DenReanin/chess-master)** | Tactical chess analyzer and puzzle trainer with Stockfish, offline heuristic engine, and PGN/Chess.com import | Python, FastAPI, Stockfish, PWA | Personal Project |
-| **[Tachón](https://github.com/DenReanin/tachon)** | Local PII and metadata redaction tool for PDFs and images with zero cloud uploads | Python, PyMuPDF, Pillow, OCR | Privacy / Security Tool |
-| **[Corridor](https://github.com/DenReanin/corridor)** | 2D top-down survival horror game with stealth, lighting, and portable Linux/Windows builds | C++17, SFML, CMake | Team Project |
-| **[Hackathon-8IT](https://github.com/DenReanin/Hackathon-8IT)** | Accessible pedestrian routing and relief map during urban roadworks (QR/NFC, keyboard & screen-reader friendly) | JavaScript, Python, HTML/CSS | Aguas de Alicante · [Live Demo](https://denreanin.github.io/Hackathon-8IT/) |
+
+*Full project archive and live demos at [denreanin.me](https://denreanin.me).*
 
 ---
 
