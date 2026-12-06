@@ -19,8 +19,7 @@ MSc in Cybersecurity · BSc in Multimedia Engineering (University of Alicante) �
 
 I build practical tools for application security, web vulnerability testing, and interactive web systems. My background combines software and multimedia engineering with defensive security, systems hardening, and automation.
 
-**Certifications:** ISC2 Certified in Cybersecurity (CC) · Huawei HCIA-Security V4.0 · Cisco Networking Academy  
-**Languages:** Spanish & Russian (native) · English & Valencian (B2 certified)
+**Certification:** ISC2 Certified in Cybersecurity (CC)
 
 ---
 
@@ -29,12 +28,12 @@ I build practical tools for application security, web vulnerability testing, and
 | Project | Scope | Stack | Notes |
 | :--- | :--- | :--- | :--- |
 | **[Gung12](https://github.com/DenReanin/gung12)** | Dynamic web form security scanner (12 OWASP classes, SPA/WebForms, HTML/JSON/SARIF, CI/CD exit codes) | Python, Playwright, OWASP | MSc Thesis (9.0/10) · [Releases](https://github.com/DenReanin/gung12/releases) |
+| **[Code-Tracer](https://github.com/DenReanin/code-tracer)** | Interactive propositional logic and natural deduction platform (visual trees, truth tables, proofs) | Angular, TypeScript, Blockly, D3.js, KaTeX | BSc Thesis (9.5/10) · [Live Demo](https://code-tracer.vercel.app/) |
 | **[Kno-Tic](https://github.com/DenReanin/Kno-Tic)** | Explainable phishing and social-engineering analysis across text, URLs, and screenshots | React, TypeScript, FastAPI, SQLite | Banco Sabadell Mentoring |
-| **[Code-Tracer](https://github.com/DenReanin/code-tracer)** | Interactive propositional logic and natural deduction platform (visual trees, truth tables, proofs) | Angular, TypeScript, Blockly, D3.js, KaTeX | BSc Thesis (9.5/10) |
+| **[Chess Master](https://github.com/DenReanin/chess-master)** | Tactical chess analyzer and puzzle trainer with Stockfish, offline heuristic engine, and PGN/Chess.com import | Python, FastAPI, Stockfish, PWA | Personal Project |
 | **[Tachón](https://github.com/DenReanin/tachon)** | Local PII and metadata redaction tool for PDFs and images with zero cloud uploads | Python, PyMuPDF, Pillow, OCR | Privacy / Security Tool |
-| **[Hackathon-8IT](https://github.com/DenReanin/Hackathon-8IT)** | Accessible pedestrian routing and relief map during urban roadworks (QR/NFC, keyboard & screen-reader friendly) | JavaScript, Python, HTML/CSS | Aguas de Alicante · [Live Demo](https://denreanin.github.io/Hackathon-8IT/) |
 | **[Corridor](https://github.com/DenReanin/corridor)** | 2D top-down survival horror game with stealth, lighting, and portable Linux/Windows builds | C++17, SFML, CMake | Team Project |
-| **[FieldMaster](https://github.com/DenReanin/fieldmaster_abp)** | 3D sports tactical play designer powered by a custom WebGL graphics engine | Angular, Django, WebGL, Three.js, MySQL | Team Project (demo snapshot) |
+| **[Hackathon-8IT](https://github.com/DenReanin/Hackathon-8IT)** | Accessible pedestrian routing and relief map during urban roadworks (QR/NFC, keyboard & screen-reader friendly) | JavaScript, Python, HTML/CSS | Aguas de Alicante · [Live Demo](https://denreanin.github.io/Hackathon-8IT/) |
 
 ---
 
